@@ -1,0 +1,39 @@
+#window {
+    background-color: rgba(150, 4, 61, 0.2);
+    border-radius: 30px;
+    border: 1px solid #61afef;
+    color: #ffcefc;
+    border-color: #68032a;
+}
+
+#input {
+    background-color: rgba(150, 4, 61, 0.8);
+    color: #ffcefc;
+    border: 1px solid #68032a;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+#input:
+#scroll {
+    margin: 5px;
+}
+
+#text {
+    padding: 2px 2px 2px 10px;
+}
+
+#entry {
+    color: #ffcefc;
+    padding: 8px;
+    border: 2px solid #68032a;
+    border-radius: 35px;
+    margin: 1px;
+    background-color: rgb(178, 6, 74)
+}
+
+#entry:selected {
+    background-color: #cf447b;
+    color: #ffcefc;
+    border-radius: 35px;
+}

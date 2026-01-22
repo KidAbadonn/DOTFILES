@@ -1,0 +1,195 @@
+{ 
+
+  "position": "top",
+  "exlusive": "true",
+  "passthrough": "true",
+  "gtk-layer-shell": "true",
+  "margin-top": 1,
+  "margin-botton": 0,
+  "margin-left": 10,
+  "margin-right": 10,
+  "height": 43,
+  "modules-left": [
+    "cpu",
+    "memory",
+    "disk",
+    "battery",
+    "pulseaudio",
+    "pulseaudio#microphone",
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "custom/weather",
+    "separator",
+    "clock",
+    "separator",
+    "tray",
+    "custom/power",
+  ],
+
+    "custom/power": {
+        "format": "󰤆",
+        "tooltip": false,
+        "on-click": "~/.config/rofi/powermenu/type-2/powermenu.sh &"
+    },
+
+    "battery": {
+        "format": "{icon} <span color='#000000'>{capacity}%</span>",
+        "format-icons": {
+            "charging": [
+                "󰢜",
+                "󰂆",
+                "󰂇",
+                "󰂈",
+                "󰢝",
+                "󰂉",
+                "󰢞",
+                "󰂊",
+                "󰂋",
+                "󰂅"
+            ],
+           "default": [
+               "󰁺",
+               "󰁻",
+               "󰁼",
+               "󰁽",
+               "󰁾",
+               "󰁿",
+               "󰂀",
+               "󰂁",
+               "󰂂",
+               "󰁹"
+           ]
+        },
+       "format-full": "Charged ",
+       "interval": 5,
+       "states": {
+           "warning": 20,
+           "critical": 10
+       },
+       "tooltip": false
+    },
+
+  "tray": {
+    "icon-size": 20,
+    "icon-theme": "Papirus",
+    "spacing": 2, 
+  },
+   "custom/spacer": {
+        "format": " ", // Empty space
+        "tooltip": false
+  },
+  "separator": {
+    "format": " | "
+  },
+  "hyprland/window": {
+    "format": "{}",
+    "max-length": 35,
+    "rewrite": {
+      "": "Harsh"
+    },
+    "separate-outputs": true
+  },
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "icon-size": 20,
+    "font-size": 20,
+    "on-click": "activate",
+    "format-icons": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "active": "",
+      "urgent": "",
+      "persistent": "",
+      "focused": "",
+      "default": "",
+
+        },
+    "sort-by-number": true,
+    "persistent-workspaces": {
+      "*": 9,
+      "eDP-1": 9
+    }
+  },
+  "clock": {
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format": "<span color='#000000'>󰥔 </span><span color='#000000'>{:%H:%M | %a %d %b}</span>",
+    "format-alt": "{:%Y-%m-%d}"
+  },
+
+  "cpu": {
+    "format": "<span color='#000000'>󰍛</span> <span color='#000000'>{usage}%</span>",
+    "interval": 1,
+    "format-alt-click": "click",
+    "format-alt": "<span color='#000000'>{icon0}{icon1}{icon2}{icon3}</span> <span color='#000000'>{usage:>2}%</span> <span color='#000000'>󰍛</span>",
+    "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+    "on-click": "gnome-system-monitor"
+  },
+  "memory": {
+    "interval": 3,
+    "format": "<span color='#000000'> </span> <span color='#000000'>{used:0.1f}G</span>"
+  },
+   
+
+"custom/weather": {
+    "exec": "~/.config/hypr/scripts/weather.sh",
+    "return-type": "json",
+    "interval": 600,
+    "format": " {text} "
+},
+
+
+  "pulseaudio": {
+    "format": "<span color='#000000'>{icon} </span><span color='#000000'>{volume}%</span>",
+    "format-bluetooth": "<span color='#000000'>{icon}</span> <span color='#000000'>{volume}%</span>",
+    "tooltip": false,
+    "format-muted": "<span color='#000000'>󰝟</span> <span color='#000000'>{volume}%</span>",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "format-icons": {
+      "headphone": "",
+      "hands-free": "",
+      "headset": "",
+      "phone": "",
+      "portable": "",
+      "car": "",
+      "default": [
+        "",
+        "",
+        "",
+      ]
+    }
+  },
+  "pulseaudio#microphone": {
+    "format": "{format_source}",
+    "format-source": "<span color='#000000'></span><span color='#000000'>{volume}%</span>",
+    "format-source-muted": "<span color='#000000'></span> <span color='#000000'>{volume}%</span>",
+    "on-click": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+    "on-scroll-up": "pamixer --default-source --increase 5 --set-limit 100",
+    "on-scroll-down": "pamixer --default-source --decrease 5"
+  },
+
+   "hyprland/language": {
+
+  "format": "<span color='#000000'>󰌌</span> <span color='#000000'>{}</span>",
+
+  "format-ar": "ara",
+
+  "format-en": "eng",
+
+},
+  "disk":{
+	"interval": 3,
+  "path": "/home",
+	"format": "<span color='#000000'>  </span><span color='#000000'>{free}</span>",
+	"unit": "GB"
+},
+}

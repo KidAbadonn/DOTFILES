@@ -1,0 +1,8 @@
+* {
+    background:rgb(109, 109, 109);
+    background-alt:rgb(29, 29, 29);
+    foreground:     #FFFFFFFF;
+    selected:rgb(255, 255, 255);
+    active:rgb(0, 0, 0);
+    urgent:rgb(241, 0, 20);
+}

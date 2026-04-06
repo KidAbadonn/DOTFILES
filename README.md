@@ -1,111 +1,123 @@
 # Arch Linux + Hyprland Dotfiles
 
 
-### Ambiente otimizado para produtividade técnica e segurança
+### Optimized environment for technical productivity and security 
 
 ---
 
-## Visão Geral
+## Overview
 
-Este repositório contém minhas configurações pessoais do Arch Linux utilizando Hyprland como window manager.
+This repo contains my personal configurations for archlinux using Hyprland as WM.
 
-O ambiente foi projetado com foco em:
+The environment was designed with a strong focus on:
 
-* produtividade no terminal
-* fluxo rápido para tarefas técnicas
-* organização visual eficiente
-* suporte a atividades de redes e segurança
+* Terminal-driven productivity
+* Fast workflow for technical tasks
+* Efficient and minimalistic visual organization
+* Support for networking and cybersecurity activities
 
 ---
 
-## Tecnologias Utilizadas
+## Technologies Used
 
-* **Sistema**: Arch Linux
+* **OS**: Arch Linux
 * **Window Manager**: Hyprland
-* **Barra**: Waybar
-* **Launcher**: rofi
 * **Shell**: zsh 
 * **Terminal**: kitty
 
 ---
 
-## Filosofia do Setup
+## Setup Philosophy
 
-Este ambiente foi configurado priorizando:
+This environment was configured prioritizing:
 
-* uso intensivo de teclado (atalhos)
-* mínima dependência de interface gráfica tradicional
-* rapidez na navegação entre janelas
-* execução eficiente de ferramentas de linha de comando
-
----
-
-## Ferramentas de Redes e Segurança
-
-O ambiente está preparado para uso com ferramentas como:
-
-* Burp Suite (análise de aplicações web)
-* Nmap (varredura de rede e descoberta de serviços)
-* John the Ripper (quebra de hashes)
-* Hashcat (uso de GPU para cracking de alta performance)
-* Netcat (debug e interação com serviços)
-* Wireshark (análise de tráfego de rede)
+* Intensive use of keyboard (shortcuts)
+* Minimal dependence on traditional graphical interface
+* Fast navigation between windows
+* Efficient execution of command-line tools
 
 ---
 
-## Exemplos de Uso
+## Network and Security Tools
 
-### Varredura de rede com Nmap
+The environment is prepared for use with tools such as:
 
-```bash
+* Burp Suite (web application analysis)
+* Nmap (network scanning and service discovery)
+* John the Ripper (hash cracking)
+* Hashcat (GPU usage for high-performance cracking)
+* Netcat (debugging and service interaction)
+* Wireshark (network traffic analysis)
+* Spiderfoot (OSINT automation framework)
+
+---
+
+## Tool Management and Installation
+
+The tools used in this environment were installed and configured manually, including dependency resolution, environment adjustments, and system integration.
+
+* Oficial Manager (pacman) for stable packages.
+* AUR (yay) for tools that isn't available in standard repos
+* Manual compilation (CMake / build) for better control and customization
+
+---
+
+## Examples of use
+
+### Port and protocol enumeration with Nmap
+
+```zsh
 nmap -A -T4 -p- target_ip
 ```
 
-### Cracking de hash com Hashcat (GPU)
+### Cracking hash with Hashcat (GPU)
 
-```bash
+```zsh
 hashcat -m 0 -a 0 hash.txt wordlist.txt
 ```
 
-### Análise de tráfego com Wireshark
+### Traffic analysis with Wireshark
 
-Captura e inspeção de pacotes para identificação de padrões e possíveis vulnerabilidades.
+Capturing and inspecting packets to identify patterns and potential vulnerabilities.
 
 ---
 
 ## Screenshots
 
-### Layout do sistema
+### System layout
 
 ![screenshot1](./screenshots/desktop.png)
 
-### Terminal em uso com ferramentas
+### Terminal in use with tools
 
 ![screenshot2](./screenshots/tools.png)
 
 ---
 
-## Estrutura do Repositório
+## Repo structure
 
 ```
 .
-├── hypr/
-├── waybar/
-├── shell/
-├── scripts/
+├── .config/ 
+|  ├── hypr/
+|  ├── kitty/
+|  ├── ...
+|  ├── waybar/
+|  └── wofi/
+├── .zshrc
 └── screenshots/
 ```
 
 ---
 
-## Objetivo
+## Objective
 
-Este projeto faz parte da minha evolução na área de tecnologia, com foco em redes e segurança, aplicando conhecimentos práticos em ambiente Linux customizado.
+This project is part of my evolution in the technology field, focusing on networks and security, applying practical knowledge in a customized Linux environment.
 
 ---
 
-## Contato
+## Contact
 
-(Se quiser, coloca LinkedIn ou GitHub aqui)
+https://www.linkedin.com/in/vitor-vieira-gobbi-483128347/
 
 ---
